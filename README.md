@@ -1,5 +1,11 @@
 # Last 1 Year
 
+[![GitHub stars](https://img.shields.io/github/stars/Neeeophytee/last-1-year?style=flat)](https://github.com/Neeeophytee/last-1-year/stargazers)
+[![skills.sh installs](https://skills.sh/b/neeeophytee/last-1-year)](https://skills.sh/neeeophytee/last-1-year)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Validate skills](https://github.com/Neeeophytee/last-1-year/actions/workflows/validate.yml/badge.svg)](https://github.com/Neeeophytee/last-1-year/actions/workflows/validate.yml)
+[![Subscribe — Web After AI](https://img.shields.io/badge/Subscribe-Web%20After%20AI-FF6719?style=flat&logo=substack&logoColor=white)](https://webafterai.substack.com/)
+
 **What did you get better at this year that never made it onto a task list?**
 
 Turn a handful of dated notes, calendar entries, commits or journal excerpts into a year you can revisit. Choose one of 13 independent skills or start with [the complete review](skills/last-1-year/SKILL.md).
