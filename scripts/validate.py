@@ -21,7 +21,11 @@ catalog = (root / "README.md").read_text(encoding="utf-8")
 paths = []
 for folder in sorted((root / "skills").iterdir()):
     skill = folder / "SKILL.md"
-    check(folder.is_dir() and list(folder.iterdir()) == [skill], folder)
+    expected = {skill}
+    if folder.name == "hermes-wrapped":
+        expected.update({folder/"scripts", folder/"scripts/render.py"})
+    check(folder.is_dir() and set(folder.rglob("*")) == expected, folder)
+    check(all(not path.is_symlink() for path in expected), folder)
     text = skill.read_text(encoding="utf-8")
     header = f"---\nname: {folder.name}\ndescription: Use when "
     check(text.startswith(header) and re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", folder.name), skill)

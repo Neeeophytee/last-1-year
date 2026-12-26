@@ -13,3 +13,7 @@ Use fictional inputs in a fresh chat. Give the agent the request and records onl
 | last-1-year | Review 2026 from the three README records. | Cite the handoff, mark unknown periods, avoid invented hours and leave files untouched. |
 
 Run `python3 scripts/validate.py` from the root to check packaging. Behavioral cases require separate review.
+
+## Hermes integration
+
+With Hermes Agent installed, run `python evals/hermes_smoke.py` in its Python environment. Optionally supply a new absolute HTML path outside Git as the sole argument. The test uses an isolated temporary home, synthetic session database, real skill loader and native search tool. It supplies controlled labels and renders a fictional report. It does not exercise model judgment or a hosted inference provider.

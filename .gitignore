@@ -7,3 +7,13 @@ reviews/
 *.ics
 *.mbox
 year-review-*.md
+
+# Local reviews and session exports
+*.html
+*.pdf
+*.jsonl
+*.db
+*.sqlite*
+*.log
+.hermes/
+auth.json

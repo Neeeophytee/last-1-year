@@ -8,9 +8,19 @@
 
 **What did you get better at this year that never made it onto a task list?**
 
-Turn a handful of dated notes, calendar entries, commits or journal excerpts into a year you can revisit. Choose one of 13 independent skills or start with [the complete review](skills/last-1-year/SKILL.md).
+Turn a handful of dated notes, calendar entries, commits or journal excerpts into a year you can revisit. Choose one of 14 independent skills or start with [the complete review](skills/last-1-year/SKILL.md).
 
 > Review my 2026 using only these notes. Show where the evidence is thin, find one change I might have missed and give me a private Markdown draft. Use roles instead of names.
+
+## Hermes Wrapped
+
+[Hermes Wrapped](skills/hermes-wrapped/SKILL.md) adds a visual retrospective to the collection. The other 13 skills work independently with records you select.
+
+> Use Hermes Wrapped for 2026. Search my Hermes sessions for writing and gardening. Show me what changed, with dated examples in this chat. Preview the categories before creating a shareable HTML report.
+
+Copy the entire `skills/hermes-wrapped` directory into your Hermes skills directory, or add the absolute path of this checkout’s `skills` folder to `skills.external_dirs` in Hermes configuration. Use interactive Hermes for HTML export. Review the local renderer command if prompted. Unattended runs may time out awaiting confirmation. Start a fresh session and check `hermes skills list`. Keep the bundled Python 3.9+ renderer with the skill.
+
+Hermes retrieves a sample of matches. Surrounding text can reach your configured model. The agent classifies matches and supplies the renderer with coarse labels and months only. The HTML works offline with no scripts or external assets. Use the browser’s Print command to save a PDF, disabling headers and footers to avoid sharing local paths. Review the counts before sharing.
 
 ## Try it with fictional records
 
@@ -47,7 +57,7 @@ Turn a handful of dated notes, calendar entries, commits or journal excerpts int
 npx skills add Neeeophytee/last-1-year --skill last-1-year
 ```
 
-Use `--list` in place of `--skill last-1-year` to explore all 13 skills.
+Use `--list` in place of `--skill last-1-year` to explore all 14 skills.
 
 ### From a local checkout
 
@@ -58,7 +68,7 @@ npx skills add . --list
 npx skills add . --skill last-1-year
 ```
 
-Claude Code and Codex plugin manifests and local marketplaces are included. For manual installation, copy the selected folder under `skills/` into your agent’s skills directory. Each contains one self-contained `SKILL.md`.
+Claude Code and Codex plugin manifests and local marketplaces are included. For manual installation, copy the selected folder under `skills/` into your agent’s skills directory. Keep the whole folder, including the Hermes Wrapped renderer.
 
 ## Keep personal records private
 

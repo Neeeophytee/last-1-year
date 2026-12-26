@@ -1,10 +1,10 @@
 {
   "name": "last-1-year",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "Neeeophytee"
   },
-  "description": "13 skills for reflecting on a year of selected records, tracing claims to evidence and comparing years.",
+  "description": "14 skills for reflecting on a year of selected records, tracing claims to evidence and comparing years.",
   "license": "MIT",
   "keywords": [
     "annual-review",
@@ -24,6 +24,7 @@
     "./skills/future-letter",
     "./skills/review-coverage",
     "./skills/last-1-year",
-    "./skills/year-over-year"
+    "./skills/year-over-year",
+    "./skills/hermes-wrapped"
   ]
 }
