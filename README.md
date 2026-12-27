@@ -8,7 +8,7 @@
 
 **What did you get better at this year that never made it onto a task list?**
 
-Turn a handful of dated notes, calendar entries, commits or journal excerpts into a year you can revisit. Choose one of 14 independent skills or start with [the complete review](skills/last-1-year/SKILL.md).
+Turn a handful of dated notes, calendar entries, commits or journal excerpts into a year you can revisit. Choose one of 17 independent skills or start with [the complete review](skills/last-1-year/SKILL.md).
 
 > Review my 2026 using only these notes. Show where the evidence is thin, find one change I might have missed and give me a private Markdown draft. Use roles instead of names.
 
@@ -35,6 +35,16 @@ Turn a handful of dated notes, calendar entries, commits or journal excerpts int
 | [people-who-helped](skills/people-who-helped/SKILL.md) | Reflect on contributors, collaborations or people to thank after a year. |
 | [future-letter](skills/future-letter/SKILL.md) | Draft a private letter to your future self based on annual review findings. |
 
+## Revisit your AI conversations
+
+Start with selected, redacted chat excerpts or readable text, Markdown or JSON exports. If your agent supports history search, explicitly choose which conversations it may search. These skills do not sign in to chat services.
+
+- [ai-conversation-archaeology](skills/ai-conversation-archaeology/SKILL.md) traces a topic across chats and separates suggestions from decisions and outcomes.
+- [learning-trajectory](skills/learning-trajectory/SKILL.md) compares early and later attempts at similar tasks, accounting for help received.
+- [forgotten-ideas](skills/forgotten-ideas/SKILL.md) looks for unresolved ideas and checks for later progress before suggesting a small experiment.
+
+> Review my selected newsletter chats. Which ideas did I act on, what did I learn to do myself and which experiments still look worth trying?
+
 ## Before and after the review
 
 - [review-coverage](skills/review-coverage/SKILL.md) checks which parts of the year your sources can represent.
@@ -48,7 +58,7 @@ Turn a handful of dated notes, calendar entries, commits or journal excerpts int
 npx skills add Neeeophytee/last-1-year --skill last-1-year
 ```
 
-Use `--list` in place of `--skill last-1-year` to explore all 14 skills.
+Use `--list` in place of `--skill last-1-year` to explore all 17 skills.
 
 ### From a local checkout
 

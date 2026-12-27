@@ -28,4 +28,4 @@ npx skills@latest add Neeeophytee/last-1-year --skill hermes-wrapped -a hermes-a
 
 **Local checkout** for contributors or offline use
 
-Copy the entire `skills/hermes-wrapped` folder into the active profile’s skills directory (default `~/.hermes/skills/`). To make all 14 skills available directly from a checkout, add the absolute path of its `skills` folder to [skills.external_dirs](https://hermesagent.com/docs/user-guide/features/skills/) in the Hermes configuration.
+Copy the entire `skills/hermes-wrapped` folder into the active profile’s skills directory (default `~/.hermes/skills/`). To make all 17 skills available directly from a checkout, add the absolute path of its `skills` folder to [skills.external_dirs](https://hermesagent.com/docs/user-guide/features/skills/) in the Hermes configuration.
