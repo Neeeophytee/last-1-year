@@ -20,6 +20,8 @@ Turn a handful of dated notes, calendar entries, commits or journal excerpts int
 
 **A quiet win** — By July someone else had run a process you described doing yourself in February [A, C]. The April automation may have helped [B]. We cannot tell how many hours it saved.
 
+Using Obsidian? [Try the sample vault and annual review template](examples/obsidian/README.md) with four fictional notes. No community plugins required.
+
 ## Ten ways to look back
 
 | Skill | Use it to |
